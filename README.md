@@ -30,4 +30,4 @@ I aim to combine computational neuroscience, neuroinformatics, and clinically re
 
 ### Connect
 
-[LinkedIn](https://www.linkedin.com/in/tasnim-ansari-61b356145/) | [GitHub](https://github.com/VenusQueen)
+[Research Website](https://venusqueen.github.io/) | [LinkedIn](https://www.linkedin.com/in/tasnim-ansari-61b356145/) | [GitHub](https://github.com/VenusQueen)
