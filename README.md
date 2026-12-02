@@ -20,9 +20,36 @@ I work at the intersection of computational biology, statistical analysis, and s
 
 Exploratory analysis of the public PBMC3k dataset using Scanpy, including quality control, normalization, dimensionality reduction, clustering, and preliminary cell-type annotation.
 
-**GraphForge | Scientific Analysis & Visualization**
+### Computational neuroscience research portfolio
 
-Scientific software development project focused on automated statistical workflows, reproducibility, validation, and publication-quality visualization. Public software materials are not yet available.
+*Milestone snapshot · December 2, 2026*
+
+| Project | Current milestone | Next milestone |
+| --- | --- | --- |
+| [GraphForge](https://venusqueen.github.io/projects.html) | Numerical benchmarking and figure generation | Final quality control and documentation |
+| [The Cerebral Atlas](https://venusqueen.github.io/atlas.html) | Interactive reference-anatomy platform | Cross-atlas registration and anatomical validation |
+| NeuralDecode | Experimental design | Reproducible human fMRI decoding baseline |
+| [NeuroAffect](https://venusqueen.github.io/research.html) | Research question and study design | Dataset selection and initial modeling experiment |
+
+**GraphForge — Scientific Analysis & Visualization**
+
+Developed modular R-based statistical analysis, quality-control and visualization workflows. Achieved numerical agreement in 76 of 76 tested GraphPad Prism reference comparisons and generated 227 standardized figures. These benchmarks apply only to the tested scope; final validation and documentation remain separate milestones. Software has not been publicly released, and unpublished laboratory data are not shared.
+
+**The Cerebral Atlas — Spatial Neuroinformatics**
+
+Built an interactive 3D human reference-anatomy explorer with 19 curated anatomical profiles, structure isolation, cutaways, reversible exploded views, linked historical anatomical references, educational quizzes and an augmented-reality interface. Integrated an independent JHU MRI-derived internal capsule visualization. Cross-atlas registration, quantitative anatomical validation and physical-device testing remain to be established. The platform is not an original patient MRI segmentation or clinical tool.
+
+[Explore the Cerebral Atlas](https://venusqueen.github.io/atlas.html)
+
+**NeuralDecode — Human Neural Decoding**
+
+Research initiative investigating machine-learning approaches to decoding human neural activity. The proposed first milestone is a reproducible visual-stimulus classification experiment using public human fMRI data, with run-aware cross-validation and baseline classifiers. Dataset acquisition, model training and performance results are not yet verified.
+
+**NeuroAffect — Computational Affective Neuroscience**
+
+Research initiative investigating computational models of human emotional processing and regulation using existing neurophysiological and behavioral data. Dataset selection and hypothesis development precede the first modeling experiment; no empirical results are claimed.
+
+[Explore research directions](https://venusqueen.github.io/research.html)
 
 ### Research Direction
 
