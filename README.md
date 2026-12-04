@@ -14,12 +14,6 @@ I work at the intersection of computational biology, statistical analysis, and s
 - **Bioinformatics:** Genome assembly, comparative genome annotation, and single-cell RNA sequencing
 - **Computing:** Python, R, Linux, Slurm, and high-performance computing
 
-### Selected Projects
-
-**[Single-Cell RNA-seq Analysis of Human PBMCs](https://github.com/VenusQueen/scRNAseq-PBMC3k-Analysis)**
-
-Exploratory analysis of the public PBMC3k dataset using Scanpy, including quality control, normalization, dimensionality reduction, clustering, and preliminary cell-type annotation.
-
 ### Computational neuroscience research portfolio
 
 *Milestone snapshot · December 2, 2026*
@@ -50,6 +44,27 @@ Research initiative investigating machine-learning approaches to decoding human 
 Research initiative investigating computational models of human emotional processing and regulation using existing neurophysiological and behavioral data. Dataset selection and hypothesis development precede the first modeling experiment; no empirical results are claimed.
 
 [Explore research directions](https://venusqueen.github.io/research.html)
+
+### Academic and computational portfolio
+
+The repositories below distinguish original coursework results from supplementary educational implementations. Each README documents the available evidence, methods, and limitations.
+
+| Project | Methods and scope |
+| --- | --- |
+| [Bulk RNA-seq differential expression](https://github.com/VenusQueen/RNAseq-Differential-Expression) | GSE122544, STAR, DESeq2 genotype-by-exposure interaction, GO enrichment; historical report results |
+| [Single-cell RNA-seq — Scanpy](https://github.com/VenusQueen/scRNAseq-PBMC3k-Analysis) | Human PBMC3k, quality control, PCA, UMAP, Leiden clustering, marker exploration |
+| [Single-cell RNA-seq — Seurat](https://github.com/VenusQueen/scRNAseq-Seurat-Analysis) | Historical Zaratan coursework, marker analysis, SingleR; tested supplementary QC helpers |
+| [Comparative genome annotation](https://github.com/VenusQueen/Rainbow-Trout-Genome-Annotation) | Collaborative rainbow trout genome annotation and structural comparison |
+| [Biomedical machine learning](https://github.com/VenusQueen/Biomedical-Machine-Learning) | Five educational experiments: classification, embeddings, regression, synthetic MAGIC imputation, seed stability |
+| [Statistical modeling](https://github.com/VenusQueen/Statistical-Modeling) | Synthetic Monte Carlo inference, bootstrap, permutation tests and regression-tree splitting |
+| [RNA-seq expression quantification](https://github.com/VenusQueen/RNAseq-Expression-Quantification) | Tested synthetic EM and TPM implementation; Salmon workflow template |
+| [Bioinformatics algorithms](https://github.com/VenusQueen/Bioinformatics-Algorithms) | Suffix arrays, LCP, BWT and FM-index educational implementations |
+| [Genome assembly algorithms](https://github.com/VenusQueen/Genome-Assembly-Algorithms) | de Bruijn graphs, greedy superstrings, FASTG serialization |
+| [Microbial genome assembly](https://github.com/VenusQueen/Microbial-Genome-Assembly) | Assembly methods and supplementary contig-statistics utility |
+| [Metagenomics and sequencing QC](https://github.com/VenusQueen/Metagenomics-and-Sequencing-QC) | FastQC, MultiQC, BBDuk and BinaRena interpretation |
+| [Computational drug discovery](https://github.com/VenusQueen/Computational-Drug-Discovery) | Undergraduate PIM-2 research background; separate tested RDKit descriptor demonstration |
+
+[Browse the academic portfolio](https://venusqueen.github.io/projects.html#academic-projects)
 
 ### Research Direction
 
