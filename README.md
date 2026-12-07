@@ -51,7 +51,7 @@ The repositories below distinguish original coursework results from supplementar
 
 | Project | Methods and scope |
 | --- | --- |
-| [Bulk RNA-seq differential expression](https://github.com/VenusQueen/RNAseq-Differential-Expression) | GSE122544, STAR, DESeq2 genotype-by-exposure interaction, GO enrichment; historical report results |
+| [NPR-8 neuroimmune regulation — bulk RNA-seq](https://github.com/VenusQueen/RNAseq-Differential-Expression) | GSE122544; STAR, DESeq2 genotype-by-infection interactions, GO/KEGG enrichment; final collaborative course report and earlier analysis documented separately |
 | [Single-cell RNA-seq — Scanpy](https://github.com/VenusQueen/scRNAseq-PBMC3k-Analysis) | Human PBMC3k, quality control, PCA, UMAP, Leiden clustering, marker exploration |
 | [Single-cell RNA-seq — Seurat](https://github.com/VenusQueen/scRNAseq-Seurat-Analysis) | Historical Zaratan coursework, marker analysis, SingleR; tested supplementary QC helpers |
 | [Comparative genome annotation](https://github.com/VenusQueen/Rainbow-Trout-Genome-Annotation) | Collaborative rainbow trout genome annotation and structural comparison |
