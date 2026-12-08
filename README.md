@@ -14,36 +14,50 @@ I work at the intersection of computational biology, statistical analysis, and s
 - **Bioinformatics:** Genome assembly, comparative genome annotation, and single-cell RNA sequencing
 - **Computing:** Python, R, Linux, Slurm, and high-performance computing
 
-### Computational neuroscience research portfolio
+### Independent computational research portfolio
 
-*Milestone snapshot · December 2, 2026*
+*Research roadmap · December 7, 2026*
 
-| Project | Current milestone | Next milestone |
+| Project | Existing foundation | Proposed research direction |
 | --- | --- | --- |
-| [GraphForge](https://venusqueen.github.io/projects.html) | Numerical benchmarking and figure generation | Final quality control and documentation |
-| [The Cerebral Atlas](https://venusqueen.github.io/atlas.html) | Interactive reference-anatomy platform | Cross-atlas registration and anatomical validation |
-| NeuralDecode | Experimental design | Reproducible human fMRI decoding baseline |
-| [NeuroAffect](https://venusqueen.github.io/research.html) | Research question and study design | Dataset selection and initial modeling experiment |
+| [GraphForge](https://venusqueen.github.io/projects.html) | R-based statistical workflows and numerical benchmarking against GraphPad Prism | Reliability of hierarchical statistical inference and analysis decisions |
+| [The Cerebral Atlas](https://venusqueen.github.io/atlas.html) | Interactive 3D neuroanatomy and augmented reality | Anatomy-aware geometric optimization and anatomical fidelity |
+| Connectomics + Atlas Medical Imaging | Diffusion MRI tractography and anatomical registration workflows | Reliable structural connectivity under reconstruction and spatial-mapping uncertainty |
+| NeuralDecode | Human EEG motor-imagery decoding experiments | Neurophysiologically informed evaluation of decoder generalization |
+| [PIM2/PIM3](https://github.com/VenusQueen/PIM-Comparative-Research) | Comparative structural analysis, pharmacology curation and exploratory QSAR | Evidence-aware kinase isoform selectivity prediction |
+| [NeuroAffect](https://venusqueen.github.io/research.html) | Naturalistic fMRI and physiology data preparation | Multimodal computational modeling of human affective dynamics |
 
 **GraphForge — Scientific Analysis & Visualization**
 
-Developed modular R-based statistical analysis, quality-control and visualization workflows. Achieved numerical agreement in 76 of 76 tested GraphPad Prism reference comparisons and generated 227 standardized figures. These benchmarks apply only to the tested scope; final validation and documentation remain separate milestones. Software has not been publicly released, and unpublished laboratory data are not shared.
+Developed modular R-based statistical analysis, quality-control and visualization workflows. Achieved numerical agreement in 76 of 76 tested GraphPad Prism reference comparisons and generated 227 standardized figures in an earlier benchmark. These results apply only to the tested scope. Final validation and laboratory handover remain separate milestones. Unpublished laboratory data and software are not shared here.
 
 **The Cerebral Atlas — Spatial Neuroinformatics**
 
-Built an interactive 3D human reference-anatomy explorer with 19 curated anatomical profiles, structure isolation, cutaways, reversible exploded views, linked historical anatomical references, educational quizzes and an augmented-reality interface. Integrated an independent JHU MRI-derived internal capsule visualization. Cross-atlas registration, quantitative anatomical validation and physical-device testing remain to be established. The platform is not an original patient MRI segmentation or clinical tool.
+Built an interactive 3D human reference-anatomy explorer with structure isolation, cutaways, reversible exploded views, historical anatomical references, educational quizzes and an augmented-reality interface. The proposed research extension investigates anatomical fidelity and computational efficiency. Independent anatomical validation and physical-device testing remain necessary. This is not a clinical tool or original patient MRI segmentation.
 
 [Explore the Cerebral Atlas](https://venusqueen.github.io/atlas.html)
 
-**NeuralDecode — Human Neural Decoding**
+**Connectomics + Atlas Medical Imaging — Human Neuroimaging**
 
-Research initiative investigating machine-learning approaches to decoding human neural activity. The proposed first milestone is a reproducible visual-stimulus classification experiment using public human fMRI data, with run-aware cross-validation and baseline classifiers. Dataset acquisition, model training and performance results are not yet verified.
+Developing reproducible diffusion MRI reconstruction and anatomical mapping workflows. The planned integrated study examines structural connectivity reliability under tracking and registration uncertainty. Independent repeat-scan and anatomical validation remain pending.
+
+**NeuralDecode — Human EEG and Brain–Computer Interfaces**
+
+Developing motor-imagery EEG decoding workflows using public human recordings. The proposed research examines model dependence on spatiotemporal and spectral EEG features and its relationship to generalization across participants and recording contexts. Initial experiments are exploratory; independent validation remains pending.
+
+**PIM2/PIM3 — Structural Bioinformatics and Computational Pharmacology**
+
+Comparative kinase structural analysis, pharmacological data reconciliation and exploratory scaffold-aware QSAR modeling. The proposed research examines how structural evidence and assay comparability affect selectivity prediction. Existing repository results are exploratory and do not establish intrinsic selectivity or experimentally validated drug candidates.
+
+[View research repository](https://github.com/VenusQueen/PIM-Comparative-Research)
 
 **NeuroAffect — Computational Affective Neuroscience**
 
-Research initiative investigating computational models of human emotional processing and regulation using existing neurophysiological and behavioral data. Dataset selection and hypothesis development precede the first modeling experiment; no empirical results are claimed.
+Preparing public naturalistic human fMRI and physiological recordings for multimodal modeling of affective dynamics. The proposed study investigates predictive information from brain, body and stimulus measurements. Consensus emotion annotations are distinguished from individually reported emotional experiences. No validated decoding results are claimed.
 
-[Explore research directions](https://venusqueen.github.io/research.html)
+[Explore research directions](https://venusqueen.github.io/research.html#research-program)
+
+These research directions are under development. Proposed contributions are subject to literature review, experimental validation and independent evaluation; no publication or confirmed novelty is claimed. Unpublished experimental protocols, restricted data and unreleased code are kept out of the public profile.
 
 ### Academic and computational portfolio
 
