@@ -59,6 +59,28 @@ Preparing public naturalistic human fMRI and physiological recordings for multim
 
 These research directions are under development. Proposed contributions are subject to literature review, experimental validation and independent evaluation; no publication or confirmed novelty is claimed. Unpublished experimental protocols, restricted data and unreleased code are kept out of the public profile.
 
+### Research progress snapshot
+
+*December 7, 2026 · Selected documented computational milestones, not final manuscript results.*
+
+| Project | Recorded progress |
+| --- | --- |
+| **GraphForge** | 76/76 reference comparisons · 227 standardized figures |
+| **The Cerebral Atlas** | 19 curated anatomical profiles · 3D and AR interfaces |
+| **Connectomics + Atlas Medical Imaging** | 38,175 generated streamlines · 28,159 retained · 3 parameter experiment families |
+| **NeuralDecode** | 106/109 participants processed · 4,768 epochs · 61.08% mean balanced accuracy |
+| **PIM2 / PIM3** | 3,977 ChEMBL activity records · 881 paired comparisons · 870 molecular structures · 180 model fits |
+| **NeuroAffect** | 4 participants in an exploratory modeling run · 100 regional parcels · 351 eligible volumes per participant |
+
+- **GraphForge:** Implemented modular statistical analysis, quality control, automated scientific visualization and reporting. Numerical agreement was established for the tested GraphPad Prism comparisons; visual parity, generalization to new inputs and installer acceptance remain separate checks. Finalize quality control and laboratory handover. No unpublished laboratory data or source code are released.
+- **The Cerebral Atlas:** Built an interactive reference-anatomy platform with structure isolation, cutaways, anatomical references, quizzes and augmented reality. Research extension investigates anatomy-aware geometric optimization. Quantitative anatomical fidelity and independent physical-device validation remain pending.
+- **Connectomics + Atlas Medical Imaging:** Reconstructed a Stanford HARDI diffusion MRI tractogram using constrained spherical deconvolution and deterministic tracking. Baseline mean retained streamline length was 148.21 mm. Conducted step-size, seeding and spherical harmonic sensitivity experiments; separate medical-imaging work includes exploratory affine registration, common-space reconstruction and spatial QC. Consolidate parameter results, verify anatomical endpoint assignment and test repeat-scan reliability. Streamline retention is not anatomical ground truth.
+- **NeuralDecode:** Implemented a motor-imagery EEG pipeline using PhysioNet recordings and a fixed CSP-LDA baseline with within-subject leave-one-run-out evaluation. Three participants failed technical eligibility checks in this baseline; later model experiments remain under review. Independent artifact checks, held-out-participant testing and cross-dataset validation are required. Baseline accuracy is not unseen-subject or clinical performance.
+- **PIM2 / PIM3:** Compared kinase structures and mapped 307 stable residue correspondences. Curated pharmacology records, generated molecular descriptors and evaluated scaffold-aware QSAR models, producing 6,912 out-of-fold predictions. Selected figures and aggregate results are available in the public repository. Verify primary assay protocols and matched measurements; validate intrinsic selectivity and external generalization. No experimentally confirmed drug candidates are claimed.
+- **NeuroAffect:** Acquired and checked naturalistic Emo-FilM fMRI and physiology inputs, extracted regional time series, and executed initial parcel-level encoding evaluations for four participants. The current research direction separates brain, body and stimulus information. Timing, motion, physiology and annotation alignment require additional QC; no independently validated affect-decoding result is claimed.
+
+[Full research progress and validation notes](https://venusqueen.github.io/research.html#research-progress)
+
 ### Academic and computational portfolio
 
 The repositories below distinguish original coursework results from supplementary educational implementations. Each README documents the available evidence, methods, and limitations.
